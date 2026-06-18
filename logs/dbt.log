@@ -28,3 +28,70 @@ Happy modeling!
 [0m16:47:21.532504 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000239E4463820>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000239E457FD10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000239E46E8270>]}
 [0m16:47:21.533041 [debug] [MainThread]: Flushing usage events
 [0m16:47:22.657210 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:44:00.405920 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002612177E7B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002611E4AAE90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026123B17ED0>]}
+
+
+============================== 17:44:00.415861 | 2c878497-9c00-40c2-8e6e-d2b8dc474a7a ==============================
+[0m17:44:00.415861 [info ] [MainThread]: Running with dbt=1.11.11
+[0m17:44:00.417544 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\travi\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m17:44:00.476976 [info ] [MainThread]: dbt version: 1.11.11
+[0m17:44:00.477792 [info ] [MainThread]: python version: 3.13.4
+[0m17:44:00.478582 [info ] [MainThread]: python path: E:\DataEngineering\.venv\Scripts\python.exe
+[0m17:44:00.479592 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m17:44:00.790523 [info ] [MainThread]: Using profiles dir at C:\Users\travi\.dbt
+[0m17:44:00.791361 [info ] [MainThread]: Using profiles.yml file at C:\Users\travi\.dbt\profiles.yml
+[0m17:44:00.792201 [info ] [MainThread]: Using dbt_project.yml file at E:\DataEngineering\ecommerce-dbt-platform\dbt_project.yml
+[0m17:44:00.796967 [info ] [MainThread]: adapter type: duckdb
+[0m17:44:00.797695 [info ] [MainThread]: adapter version: 1.10.1
+[0m17:44:00.798545 [info ] [MainThread]: Configuration:
+[0m17:44:00.799545 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m17:44:00.800361 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m17:44:00.801425 [info ] [MainThread]: Required dependencies:
+[0m17:44:00.802290 [debug] [MainThread]: Executing "git --help"
+[0m17:44:00.901856 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m17:44:00.902898 [debug] [MainThread]: STDERR: "b''"
+[0m17:44:00.903424 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m17:44:00.904123 [info ] [MainThread]: Connection:
+[0m17:44:00.904896 [info ] [MainThread]:   database: instacart_dev
+[0m17:44:00.906144 [info ] [MainThread]:   schema: main
+[0m17:44:00.907257 [info ] [MainThread]:   path: E:/DataEngineering/data_lake/instacart_dev.duckdb
+[0m17:44:00.908619 [info ] [MainThread]:   config_options: None
+[0m17:44:00.909621 [info ] [MainThread]:   extensions: None
+[0m17:44:00.910437 [info ] [MainThread]:   settings: {}
+[0m17:44:00.911254 [info ] [MainThread]:   external_root: .
+[0m17:44:00.912207 [info ] [MainThread]:   use_credential_provider: None
+[0m17:44:00.913128 [info ] [MainThread]:   attach: None
+[0m17:44:00.916335 [info ] [MainThread]:   filesystems: None
+[0m17:44:00.917123 [info ] [MainThread]:   remote: None
+[0m17:44:00.917798 [info ] [MainThread]:   plugins: None
+[0m17:44:00.918563 [info ] [MainThread]:   disable_transactions: False
+[0m17:44:00.920168 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m17:44:01.320433 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m17:44:01.627200 [debug] [MainThread]: Using duckdb connection "debug"
+[0m17:44:01.627831 [debug] [MainThread]: On debug: select 1 as id
+[0m17:44:01.628353 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m17:44:01.651119 [debug] [MainThread]: DuckDB adapter: duckdb error: IO Error: The file "E:\DataEngineering\data_lake\instacart_dev.duckdb" exists, but it is not a valid DuckDB database file!
+[0m17:44:01.651586 [debug] [MainThread]: DuckDB adapter: Error running SQL: select 1 as id
+[0m17:44:01.651921 [debug] [MainThread]: DuckDB adapter: Rolling back transaction.
+[0m17:44:01.652252 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m17:44:01.661444 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m17:44:01.662294 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m17:44:01.662867 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <E:\DataEngineering\ecommerce-dbt-platform\dbt_project.yml> not found
+
+[0m17:44:01.663476 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >IO Error: The file "E:\DataEngineering\data_lake\instacart_dev.duckdb" exists, but it is not a valid DuckDB database file!
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m17:44:01.665135 [debug] [MainThread]: Command `dbt debug` failed at 17:44:01.664878 after 1.60 seconds
+[0m17:44:01.665820 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m17:44:01.666415 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026123D55810>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026123E21250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026123CF9BF0>]}
+[0m17:44:01.667084 [debug] [MainThread]: Flushing usage events
+[0m17:44:02.943132 [debug] [MainThread]: An error was encountered while trying to flush usage events
