@@ -1,0 +1,19 @@
+version: 2
+
+sources:
+
+  - name: main
+
+    tables:
+
+      - name: raw_orders
+
+      - name: raw_products
+
+      - name: raw_departments
+
+      - name: raw_aisles
+
+      - name: raw_order_products_prior
+
+      - name: raw_order_products_train

@@ -1,0 +1,43 @@
+version: 2
+
+models:
+
+  - name: stg_orders
+
+    columns:
+
+      - name: order_id
+
+        tests:
+          - unique
+          - not_null
+
+  - name: stg_products
+
+    columns:
+
+      - name: product_id
+
+        tests:
+          - unique
+          - not_null
+
+  - name: stg_departments
+
+    columns:
+
+      - name: department_id
+
+        tests:
+          - unique
+          - not_null
+
+  - name: stg_aisles
+
+    columns:
+
+      - name: aisle_id
+
+        tests:
+          - unique
+          - not_null
