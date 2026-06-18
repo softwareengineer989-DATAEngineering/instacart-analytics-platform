@@ -1,0 +1,30 @@
+[0m16:46:45.020989 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000239E20DE7B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000239DEDDAE90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000239E4467D90>]}
+
+
+============================== 16:46:45.029003 | 4baddc66-a63d-4d38-a3b2-91caf95748f5 ==============================
+[0m16:46:45.029003 [info ] [MainThread]: Running with dbt=1.11.11
+[0m16:46:45.030013 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\travi\\.dbt', 'invocation_command': 'dbt init instacart_analytics', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m16:46:45.064892 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\travi\.dbt
+[0m16:46:45.070932 [debug] [MainThread]: Starter project path: E:\DataEngineering\.venv\Lib\site-packages\dbt\include\starter_project
+[0m16:46:45.087572 [info ] [MainThread]: 
+Your new dbt project "instacart_analytics" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m16:46:45.088295 [info ] [MainThread]: Setting up your profile.
+[0m16:47:21.530066 [info ] [MainThread]: Profile instacart_analytics written to C:\Users\travi\.dbt\profiles.yml using target's sample configuration. Once updated, you'll be able to start developing with dbt.
+[0m16:47:21.531786 [debug] [MainThread]: Command `dbt init` succeeded at 16:47:21.531575 after 36.71 seconds
+[0m16:47:21.532504 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000239E4463820>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000239E457FD10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000239E46E8270>]}
+[0m16:47:21.533041 [debug] [MainThread]: Flushing usage events
+[0m16:47:22.657210 [debug] [MainThread]: An error was encountered while trying to flush usage events
